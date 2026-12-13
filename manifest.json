@@ -1,0 +1,19 @@
+{
+  "name": "Indigo Browser",
+  "short_name": "Indigo",
+  "description": "Ultra-Fast, Secure & Private Mobile Web Browser",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#702963",
+  "theme_color": "#702963",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any 192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
